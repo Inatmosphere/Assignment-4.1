@@ -1,0 +1,21 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 30px;    /* Add empty space around page */
+}
+
+input {
+  padding: 8px;
+  margin: 10px 0;
+}
+
+button {    /* Styles every button on the page */
+  padding: 8px 12px;
+  margin: 5px;
+}
+
+#movieList {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid black;
+  min-height: 80px;
+}

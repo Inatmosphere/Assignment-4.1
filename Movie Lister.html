@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie List</title>
+  <link rel="stylesheet" href="css.css"> <!-- referencing CSS styles script -->
+  <script src="java script.js" defer></script> <!-- referencing JS script -->
+</head>
+<body>
+  <main class="container"> <!-- Main page container -->
+    <h1>Movie List Builder</h1> <!-- Title -->
+
+    <section class="input-section">
+      <label for="movieInput">Enter a movie title:</label>
+
+      <div class="controls"> <!-- Container for controls -->
+        <input
+          type="text"
+          id="movieInput"
+          placeholder="Example: Star Wars"
+          autocomplete="off"
+        >
+        <button id="addButton">Add Movie</button> <!-- Declaring button for add movie function-->
+      </div>
+    </section>
+
+    <section class="button-section">
+      <button id="displayButton">Display List</button> <!-- Declaring button for display function-->
+      <button id="resetButton" class="reset-button">Reset List</button><!-- Declaring button for reset function-->
+    </section>
+
+    <section class="list-section"> <!-- movie list section -->
+      <h2>Complete Movie List</h2>
+      <div id="movieList" class="movie-list">
+        <p class="empty-message">No movies have been added yet.</p> <!-- If no input -->
+      </div>
+    </section>
+  </main>
+</body>
+</html>
