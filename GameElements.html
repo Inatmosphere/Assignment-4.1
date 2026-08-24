@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Player Setup</title>
+    <link rel="stylesheet" href="Gamestyles.css"> <!-- referencing CSS styles script -->
+</head>
+<body>
+    <main class="game-container">    <!-- Main content area of the page -->
+        <h1>Player Setup</h1>
+        <p class="intro">Enter your character details before starting the game.</p>
+
+        <form id="playerForm"> <!-- creating a form to capture player information -->
+            <label for="username">User Name</label> <!-- Label for username -->
+            <input type="text" id="username" name="username" placeholder="Example: Bill" required>
+
+            <label for="weapon">Weapons</label> <!-- Label for weapon -->
+            <input type="text" id="weapon" name="weapon" placeholder="Example: sword" required>
+
+            <label for="health">Health / Damage</label> <!-- Label for health -->
+            <input type="number" id="health" name="health" placeholder="Example: 100" min="0" required>
+
+            <label for="points">Point Total</label> <!-- Label for points -->
+            <input type="number" id="points" name="points" placeholder="Example: 100" min="0" required>
+
+            <button type="submit">Start Game</button> <!-- declaring button to upload info -->
+        </form>
+
+        <section class="output-area" aria-live="polite"> <!-- Section used to show the game info -->
+            <h2>Game Status</h2>
+            <textarea id="gameOutput" readonly placeholder="Your player information will appear here..."></textarea>
+        </section>
+
+            <script src="GameJS.js"></script> <!-- referencing JS script -->
+    </main>
+</body>
+</html>

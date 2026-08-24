@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue; /* Sets the background color of the entire webpage to light blue. */
+    color: black;
+    margin: 20px;
+}
+
+.game-container { /* Outlining setup for main elements */
+    width: 500px;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button { /* Sets button color */
+    margin-top: 15px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover { /* Sets button color when hover over. */
+    background-color: darkblue;
+}
+
+.output-area {
+    margin-top: 20px;
+}
+
+textarea {
+    height: 160px;
+}
